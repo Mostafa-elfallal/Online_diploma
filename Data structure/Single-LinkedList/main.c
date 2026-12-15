@@ -2,7 +2,7 @@
  * main.c
  *
  *  Created on: Mar 30, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 #include "SLL.h"
 #include <string.h>

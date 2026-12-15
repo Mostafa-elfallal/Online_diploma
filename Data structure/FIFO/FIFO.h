@@ -2,7 +2,7 @@
  * FIFO.h
  *
  *  Created on: Mar 30, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 
 #ifndef FIFO_H_

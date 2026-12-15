@@ -2,7 +2,7 @@
  * LIFO.h
  *
  *  Created on: Mar 30, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 
 #ifndef LIFO_H_

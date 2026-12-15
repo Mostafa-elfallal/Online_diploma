@@ -2,7 +2,7 @@
  * button.c
  *
  * Created: 6/28/2021 3:17:46 PM
- *  Author: Darsh
+ *  Author: Mostafa ElFallal
  */ 
 #include "button.h"
 void buttoninit(Button *b , char * REG, char pin , buttonpull mode){

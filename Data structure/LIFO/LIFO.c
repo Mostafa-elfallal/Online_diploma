@@ -2,7 +2,7 @@
  * LIFO.c
  *
  *  Created on: Mar 29, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 #include "LIFO.h"
 LIFO_Status LIFO_Push (LIFO* me , LIFO_element * item){

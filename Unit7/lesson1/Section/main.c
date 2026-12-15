@@ -2,7 +2,7 @@
  * unit7-lesson1-section.c
  *
  * Created: 6/26/2021 1:27:54 AM
- * Author : Darsh
+ * Author : Mostafa ElFallal
  */ 
 #define MAXDELAYER 50000
 #include <avr/io.h>
