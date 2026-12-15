@@ -1,0 +1,14 @@
+# STM32CubeIDE build folders
+Debug/
+Release/
+
+# Compiler and linker output
+*.o
+*.d
+*.su
+*.elf
+*.axf
+*.bin
+*.hex
+*.exe
+*.pdb
