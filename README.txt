@@ -1,1 +1,1 @@
-Online Doploma
+Online Diploma
